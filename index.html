@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>ولّعها سلة</title>
+<!-- The page a challenge link leads to: opens the game with the friend's round, or the App Store. Nothing is stored or sent. STORE: the game's App Store address, once it has one. -->
+<style>*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px;text-align:center;background:linear-gradient(#2a1d6b,#0d1233);color:#fff;font:600 18px/1.6 Tahoma,Arial,sans-serif}h1{margin:0;font-size:38px}b{display:block;font-size:76px;line-height:1.1;color:#ffd04a}p{margin:0;color:#d3d0f0}a{display:block;width:min(100%,340px);padding:15px 22px;border-radius:18px;text-decoration:none;font-size:20px;background:#ff8a45;color:#1d0b06}a.two{background:none;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}[hidden]{display:none}</style></head>
+<body><h1>ولّعها سلة</h1><p id="t">تحديات سلة بـ60 ثانية</p><b id="n" hidden></b><a id="go" hidden>عندي اللعبة، افتح التحدي</a><a id="get" class="two" hidden>نزّل اللعبة</a><p id="w" hidden>اللعبة تنزل قريب بمتجر أبل</p>
+<script>
+const STORE='';
+const AB='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',$=i=>document.getElementById(i),m=/^#(vs1-([0-9A-Za-z]{39})[0-9A-Za-z]{2})$/.exec(location.hash);
+if(m){let v=0;for(let i=0;i<16;i++)v+=AB.indexOf(m[2][i*2])*62+AB.indexOf(m[2][i*2+1]);$('t').textContent='صاحبك يتحداك تكسر رقمه';$('n').textContent=v;$('n').hidden=false;$('go').href='wallaha://c#'+m[1];$('go').hidden=false}
+if(STORE){$('get').href=STORE;$('get').hidden=false}else $('w').hidden=false;
+</script></body></html>
